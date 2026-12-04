@@ -38,6 +38,30 @@ window.PRODUK = {
     pesanWA: "Halo, saya mau beli Kasirku",
   },
 
+  labaseller: {
+    nama: "Template Excel Hitung Laba Bersih Seller",
+    kategori: "Template Excel · Shopee & TikTok",
+    ringkas: "Hitung laba bersih otomatis: admin, gratis ongkir, dan voucher.",
+    ikon: "📈",
+    status: "tersedia",
+    halaman: "template-laba-seller/",
+    shopee: "",
+    lynk: "",
+    pesanWA: "Halo, saya mau beli Template Excel Hitung Laba Bersih Seller",
+  },
+
+  masterclassai: {
+    nama: "Kursus Masterclass AI",
+    kategori: "Kursus",
+    ringkas: "Kursus digital tentang AI. Sekali bayar, tanpa langganan.",
+    ikon: "🤖",
+    status: "tersedia",
+    halaman: "masterclass-ai/",
+    shopee: "",
+    lynk: "",
+    pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
+  },
+
   dashboard: {
     nama: "Dashboard Bisnis",
     kategori: "Excel · Looker Studio · Power BI",
