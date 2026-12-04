@@ -18,3 +18,7 @@ Teks bertanda kuning (`ISI FITUR`, `ISI JAWABAN`) ada di `index.html`, cari kata
 2. Salin folder `kasirku/` jadi folder baru, misal `dashboard/`, ganti isinya,
    lalu ubah semua `data-produk="kasirku"` jadi `data-produk="dashboard"`.
 3. Di `config.js` set `status: "tersedia"` dan `halaman: "dashboard/"`. Kartunya di beranda jadi bisa diklik.
+
+## Catatan cache
+GitHub Pages menyimpan cache file ±10 menit. Setiap mengubah `config.js`, CSS, atau JS,
+naikkan angka `?v=` di tag `<script>`/`<link>` semua halaman supaya pengunjung langsung dapat versi baru.
