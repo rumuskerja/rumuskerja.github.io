@@ -60,6 +60,7 @@ window.PRODUK = {
     ikon: "📈",
     status: "tersedia",
     halaman: "template-laba-seller/",
+    gambar: "template-laba-seller/img/cover.jpg",
     shopee: "https://id.shp.ee/BiABTSkf",
     lynk: "",
     pesanWA: "Halo, saya mau beli Template Excel Hitung Laba Bersih Seller",
@@ -76,17 +77,5 @@ window.PRODUK = {
     shopee: "https://id.shp.ee/39Xvibfy",
     lynk: "",
     pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
-  },
-
-  dashboard: {
-    nama: "Dashboard Bisnis",
-    kategori: "Excel · Looker Studio · Power BI",
-    ringkas: "Template dashboard siap pakai untuk memantau usaha.",
-    ikon: "📊",
-    status: "segera",
-    halaman: "",
-    shopee: "",
-    lynk: "",
-    pesanWA: "Halo, saya mau tanya Dashboard Bisnis",
   },
 };

@@ -19,7 +19,7 @@ Teks bertanda kuning (`ISI FITUR`, `ISI JAWABAN`) ada di `index.html`, cari kata
 - `assets/`: CSS dan JS bersama semua halaman.
 
 ## Menambah produk baru
-1. Tambah/ubah blok di `window.PRODUK` dalam `config.js` (contoh `dashboard` sudah ada, status `segera`).
+1. Tambah/ubah blok di `window.PRODUK` dalam `config.js`.
 2. Salin folder `kasirku/` jadi folder baru, misal `dashboard/`, ganti isinya,
    lalu ubah semua `data-produk="kasirku"` jadi `data-produk="dashboard"`.
 3. Di `config.js` set `status: "tersedia"` dan `halaman: "dashboard/"`. Kartunya di beranda jadi bisa diklik.
