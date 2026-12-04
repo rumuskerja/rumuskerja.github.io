@@ -3,6 +3,28 @@
   var toko = window.TOKO || {};
   var produk = window.PRODUK || {};
 
+  // Katalog produk di beranda (elemen #katalog)
+  var kat = document.getElementById("katalog");
+  if (kat) {
+    Object.keys(produk).forEach(function (k) {
+      var p = produk[k];
+      var siap = p.status === "tersedia" && p.halaman;
+      var el = document.createElement(siap ? "a" : "div");
+      el.className = "produk" + (siap ? "" : " segera");
+      if (siap) el.href = p.halaman;
+      el.innerHTML =
+        '<div class="produk-cover" aria-hidden="true"></div>' +
+        '<div class="produk-body"><span class="produk-kat"></span><h3></h3><p></p>' +
+        '<span class="produk-cta"></span></div>';
+      el.querySelector(".produk-cover").textContent = p.ikon || "📦";
+      el.querySelector(".produk-kat").textContent = p.kategori || "";
+      el.querySelector("h3").textContent = p.nama || k;
+      el.querySelector("p").textContent = p.ringkas || "";
+      el.querySelector(".produk-cta").textContent = siap ? "Lihat produk →" : "Segera hadir";
+      kat.appendChild(el);
+    });
+  }
+
   function matikan(el) {
     el.removeAttribute("href");
     el.classList.add("is-off");
@@ -18,7 +40,7 @@
 
     if (jenis === "wa") {
       if (toko.whatsapp) {
-        var teks = el.dataset.pesan || p.pesanWA || "Halo, saya mau tanya produk Anda";
+        var teks = el.dataset.pesan || p.pesanWA || toko.pesanWA || "Halo, saya mau tanya produk Anda";
         url = "https://wa.me/" + String(toko.whatsapp).replace(/\D/g, "") +
               "?text=" + encodeURIComponent(teks);
       }

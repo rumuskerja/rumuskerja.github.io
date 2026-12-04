@@ -1,4 +1,4 @@
-# Toko Digital: landing page
+# Rumus Kerja Bertumbuh: website toko
 
 Situs statis (HTML/CSS/JS), tanpa build. Di-host gratis lewat GitHub Pages.
 
@@ -8,9 +8,13 @@ Tombol yang link-nya masih kosong otomatis tampil "Segera hadir".
 
 Teks bertanda kuning (`ISI FITUR`, `ISI JAWABAN`) ada di `index.html`, cari kata `TODO`.
 
+## Struktur
+- `index.html`: beranda toko, katalog produk otomatis dari `config.js`.
+- `kasirku/index.html`: halaman produk Kasirku.
+- `assets/`: CSS dan JS bersama semua halaman.
+
 ## Menambah produk baru
-1. Tambah blok baru di `window.PRODUK` dalam `config.js` (contoh `dashboard` sudah ada, tinggal buka komentarnya).
-2. Salin `index.html` ke folder baru, misal `dashboard/index.html`, ganti isinya,
-   ubah `data-produk="kasirku"` jadi `data-produk="dashboard"`,
-   dan path aset jadi `../assets/...` serta `../config.js`.
-3. Halamannya akan ada di `https://<user>.github.io/dashboard/`.
+1. Tambah/ubah blok di `window.PRODUK` dalam `config.js` (contoh `dashboard` sudah ada, status `segera`).
+2. Salin folder `kasirku/` jadi folder baru, misal `dashboard/`, ganti isinya,
+   lalu ubah semua `data-produk="kasirku"` jadi `data-produk="dashboard"`.
+3. Di `config.js` set `status: "tersedia"` dan `halaman: "dashboard/"`. Kartunya di beranda jadi bisa diklik.

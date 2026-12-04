@@ -156,3 +156,24 @@ footer { padding: 32px 0 110px; color: var(--teks-2); font-size: 15px; border-to
 .wa-float.is-off { display: none; }
 
 :focus-visible { outline: 3px solid var(--tosca); outline-offset: 3px; }
+
+/* ---- Toko / katalog ---- */
+.logo-dot { width: auto; min-width: 34px; padding: 0 7px; font-size: 14px; letter-spacing: .02em; }
+.logo-txt { font-size: 17px; line-height: 1.15; }
+@media (min-width: 720px) { .logo-txt { font-size: 20px; } }
+.crumb { display: inline-block; margin: 0 12px 10px 0; font-weight: 700; font-size: 15px; text-decoration: none; }
+
+.katalog { display: grid; gap: 18px; }
+@media (min-width: 720px) { .katalog { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .katalog { grid-template-columns: repeat(3, 1fr); } }
+.produk { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--garis); border-radius: 20px; overflow: hidden; text-decoration: none; color: inherit; transition: border-color .12s, transform .12s; }
+a.produk:hover { border-color: var(--tosca); transform: translateY(-2px); }
+.produk-cover { aspect-ratio: 16 / 9; background: var(--tosca-muda); color: var(--tosca-tua); display: grid; place-items: center; font-size: 56px; }
+.produk-body { padding: 22px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.produk-kat { font-size: 14px; font-weight: 700; color: var(--tosca-tua); text-transform: uppercase; letter-spacing: .04em; }
+.produk-body h3 { margin: 0; font-size: 24px; }
+.produk-body p { margin: 0; color: var(--teks-2); font-size: 17px; }
+.produk-cta { margin-top: auto; padding-top: 14px; font-weight: 800; color: var(--tosca-tua); }
+.produk.segera { opacity: .75; }
+.produk.segera .produk-cover { background: var(--bg-2); color: #8A979F; }
+.produk.segera .produk-cta { color: #8A979F; }
