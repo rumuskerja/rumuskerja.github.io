@@ -48,7 +48,7 @@ window.PRODUK = {
       ["Printer apa yang cocok?", "Printer thermal Bluetooth 58mm atau 80mm. Printer bersifat opsional, struk juga bisa dikirim lewat WhatsApp atau disimpan sebagai PDF."],
       ["Bagaimana cara install?", "Setelah pesanan diproses, file APK dan panduan bergambar kami kirim. Kami bantu lewat chat sampai aplikasi jalan."],
       ["Kalau ganti HP bagaimana?", "Buat file backup di HP lama (Pengaturan > Backup & sinkron), kirim ke tempat aman, lalu pilih Pulihkan dari file backup di HP baru. Data pindah utuh."],
-      ["Bisa dipakai di 2 HP sekaligus?", "Bisa, misalnya untuk 2 kasir. Data tidak sinkron otomatis, tapi bisa digabung lewat file backup tanpa transaksi dobel."],
+      ["Satu pembelian untuk berapa HP?", "Tidak ada batasan jumlah HP. Tapi satu akun tidak bisa login di dua HP secara bersamaan. Data antar HP bisa digabung lewat file backup."],
       ["Kalau ada versi baru bagaimana?", "Kamu akan menerima link APK baru. Cukup install di atas aplikasi lama tanpa uninstall, data tetap aman. Buat backup dulu sebelum update."],
     ],
   },
