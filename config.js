@@ -23,6 +23,8 @@ window.TOKO = {
    DAFTAR PRODUK — urutan di sini = urutan di beranda.
    status: "tersedia" (kartu bisa diklik) atau "segera" (abu-abu).
    halaman: folder halaman produk, misal "kasirku/".
+   gambar: foto cover untuk kartu di beranda (opsional).
+   faq: daftar tanya-jawab di halaman produk. Ubah teksnya di sini.
    Untuk produk baru: salin satu blok, lalu buat folder halamannya.
    ===================================================================== */
 window.PRODUK = {
@@ -33,9 +35,22 @@ window.PRODUK = {
     ikon: "🧾",
     status: "tersedia",
     halaman: "kasirku/",
-    shopee: "",   // link listing Shopee, contoh: https://shopee.co.id/...
+    gambar: "kasirku/img/01-cover.jpg",
+    shopee: "https://id.shp.ee/3qYVaEs8",
     lynk: "https://lynk.id/rumuskerja/p80j38drnjw4",
-    pesanWA: "Halo, saya mau beli Kasirku",
+    pesanWA: "Halo, saya mau beli KasirKu",
+
+    // FAQ di halaman produk. Format: ["Pertanyaan", "Jawaban"],
+    faq: [
+      ["Perlu internet?", "Tidak. Semua data tersimpan di HP. Internet hanya dipakai untuk download pertama dan saat mengirim struk atau backup lewat WhatsApp."],
+      ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka. Tidak ada versi Pro."],
+      ["Bisa dipakai di iPhone?", "Belum. Saat ini KasirKu hanya untuk HP Android 6.0 ke atas."],
+      ["Printer apa yang cocok?", "Printer thermal Bluetooth 58mm atau 80mm. Printer bersifat opsional, struk juga bisa dikirim lewat WhatsApp atau disimpan sebagai PDF."],
+      ["Bagaimana cara install?", "Setelah pesanan diproses, file APK dan panduan bergambar kami kirim. Kami bantu lewat chat sampai aplikasi jalan."],
+      ["Kalau ganti HP bagaimana?", "Buat file backup di HP lama (Pengaturan > Backup & sinkron), kirim ke tempat aman, lalu pilih Pulihkan dari file backup di HP baru. Data pindah utuh."],
+      ["Bisa dipakai di 2 HP sekaligus?", "Bisa, misalnya untuk 2 kasir. Data tidak sinkron otomatis, tapi bisa digabung lewat file backup tanpa transaksi dobel."],
+      ["Kalau ada versi baru bagaimana?", "Kamu akan menerima link APK baru. Cukup install di atas aplikasi lama tanpa uninstall, data tetap aman. Buat backup dulu sebelum update."],
+    ],
   },
 
   labaseller: {
@@ -45,19 +60,20 @@ window.PRODUK = {
     ikon: "📈",
     status: "tersedia",
     halaman: "template-laba-seller/",
-    shopee: "",
+    shopee: "https://id.shp.ee/BiABTSkf",
     lynk: "",
     pesanWA: "Halo, saya mau beli Template Excel Hitung Laba Bersih Seller",
   },
 
   masterclassai: {
     nama: "Kursus Masterclass AI",
-    kategori: "Kursus",
-    ringkas: "Kursus digital tentang AI. Sekali bayar, tanpa langganan.",
+    kategori: "Kursus video",
+    ringkas: "Video tutorial AI step by step: teks, gambar, video, audio, sampai konten affiliate.",
     ikon: "🤖",
     status: "tersedia",
     halaman: "masterclass-ai/",
-    shopee: "",
+    gambar: "masterclass-ai/img/cover.jpg",
+    shopee: "https://id.shp.ee/39Xvibfy",
     lynk: "",
     pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
   },

@@ -177,3 +177,32 @@ a.produk:hover { border-color: var(--tosca); transform: translateY(-2px); }
 .produk.segera { opacity: .75; }
 .produk.segera .produk-cover { background: var(--bg-2); color: #8A979F; }
 .produk.segera .produk-cta { color: #8A979F; }
+
+/* ---- Gambar produk ---- */
+.hero-img { width: 100%; max-width: 460px; justify-self: center; border-radius: 24px; box-shadow: 0 30px 60px -24px rgba(13,26,45,.35); }
+.fitur-grid { display: grid; gap: 20px; }
+@media (min-width: 720px) { .fitur-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .fitur-grid { grid-template-columns: repeat(3, 1fr); } }
+.fitur-img { margin: 0; background: #fff; border: 1px solid var(--garis); border-radius: 20px; overflow: hidden; }
+.fitur-img img { width: 100%; height: auto; aspect-ratio: 1; }
+.fitur-img figcaption { padding: 18px 20px 22px; color: var(--teks-2); font-size: 17px; }
+.fitur-img figcaption b { display: block; color: var(--teks); font-size: 20px; margin-bottom: 4px; }
+.duo { display: grid; gap: 32px; align-items: center; }
+.duo > img { width: 100%; max-width: 460px; border-radius: 20px; justify-self: center; }
+@media (min-width: 900px) { .duo { grid-template-columns: .9fr 1.1fr; } }
+.cek { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 8px; }
+.cek li { padding-left: 30px; position: relative; }
+.cek li::before { content: "✓"; position: absolute; left: 0; color: var(--tosca); font-weight: 800; }
+.h3-sub { font-size: 20px; margin: 22px 0 10px; }
+.langkah-mini { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.produk-cover img { width: 100%; height: 100%; object-fit: cover; }
+.produk-cover.has-img { aspect-ratio: 1 / 1; }
+.logo-img { width: 40px; height: 40px; border-radius: 50%; flex: none; }
+.materi { list-style: none; counter-reset: m; padding: 0; margin: 0; display: grid; gap: 12px; }
+@media (min-width: 720px) { .materi { grid-template-columns: repeat(2, 1fr); } }
+.materi li { counter-increment: m; background: #fff; border: 1px solid var(--garis); border-radius: 14px; padding: 16px 18px 16px 64px; position: relative; }
+.materi li::before { content: counter(m); position: absolute; left: 16px; top: 16px; width: 34px; height: 34px; border-radius: 10px; background: var(--tosca-muda); color: var(--tosca-tua); font-weight: 800; display: grid; place-items: center; }
+.materi b { display: block; font-size: 18px; }
+.materi p { margin: 2px 0 0; color: var(--teks-2); font-size: 16px; }
+.hero-img, .duo > img, .fitur-img img { height: auto; }
+.produk-cover { aspect-ratio: 1 / 1; }

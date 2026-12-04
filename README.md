@@ -2,6 +2,11 @@
 
 Situs statis (HTML/CSS/JS), tanpa build. Di-host gratis lewat GitHub Pages.
 
+## Mengubah FAQ produk
+Buka `config.js`, cari produknya (misal `kasirku`), lalu ubah baris di bagian `faq`:
+`["Pertanyaan", "Jawaban"],`. Tambah baris baru untuk pertanyaan baru, hapus baris untuk menghilangkannya.
+Setelah disimpan, naikkan angka `?v=` (lihat Catatan cache) atau tunggu ±10 menit.
+
 ## Yang perlu diisi
 Semua link ada di **`config.js`**: nomor WhatsApp, email, link Shopee, link Lynk.
 Tombol yang link-nya masih kosong otomatis tampil "Segera hadir".

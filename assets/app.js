@@ -16,7 +16,14 @@
         '<div class="produk-cover" aria-hidden="true"></div>' +
         '<div class="produk-body"><span class="produk-kat"></span><h3></h3><p></p>' +
         '<span class="produk-cta"></span></div>';
-      el.querySelector(".produk-cover").textContent = p.ikon || "📦";
+      var cv = el.querySelector(".produk-cover");
+      if (p.gambar) {
+        var im = document.createElement("img");
+        im.src = p.gambar; im.alt = ""; im.loading = "lazy";
+        cv.classList.add("has-img"); cv.appendChild(im);
+      } else {
+        cv.textContent = p.ikon || "📦";
+      }
       el.querySelector(".produk-kat").textContent = p.kategori || "";
       el.querySelector("h3").textContent = p.nama || k;
       el.querySelector("p").textContent = p.ringkas || "";
@@ -32,6 +39,18 @@
     var lbl = el.querySelector(".btn-label");
     if (lbl) lbl.textContent = lbl.textContent.replace(/^(Beli di|Chat) /, "") + " · segera hadir";
   }
+
+  // FAQ per produk (elemen data-faq="kunci")
+  document.querySelectorAll("[data-faq]").forEach(function (box) {
+    var list = (produk[box.dataset.faq] || {}).faq || [];
+    list.forEach(function (qa) {
+      var d = document.createElement("details");
+      var s = document.createElement("summary");
+      var p = document.createElement("p");
+      s.textContent = qa[0]; p.textContent = qa[1];
+      d.appendChild(s); d.appendChild(p); box.appendChild(d);
+    });
+  });
 
   document.querySelectorAll("[data-link]").forEach(function (el) {
     var jenis = el.dataset.link; // shopee | lynk | wa
