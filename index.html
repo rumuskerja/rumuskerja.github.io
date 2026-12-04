@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kasirku · Aplikasi Kasir Android Offline untuk UMKM</title>
+  <meta name="description" content="Kasirku: aplikasi kasir Android yang jalan tanpa internet. Sekali bayar, data tersimpan di HP sendiri. Cocok untuk warung, toko, dan cafe.">
+  <meta property="og:title" content="Kasirku · Aplikasi Kasir Android Offline">
+  <meta property="og:description" content="Sekali bayar, tanpa langganan. Data tersimpan di HP sendiri.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0E9384">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E9384'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- Ikon dipakai ulang -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7Zm3 0a3 3 0 0 1 6 0"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2-1.5M2 8.8a15 15 0 0 1 4.2-2.7M22 8.8A15 15 0 0 0 10.5 5M12 20h.01"/></symbol>
+  <symbol id="i-hp" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 18h2"/></symbol>
+  <symbol id="i-sekali" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4M18 12a2 2 0 0 0 0 4h4v-4Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><span class="logo-dot">K</span>Kasirku</a>
+    <nav>
+      <a class="nav-hide" href="#fitur">Fitur</a>
+      <a class="nav-hide" href="#cara-beli">Cara beli</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">Aplikasi kasir Android</span>
+        <h1>Kasir di HP, <em>tetap jalan tanpa internet.</em></h1>
+        <p class="lead">Catat penjualan warung, toko, atau cafe langsung dari HP Android. Sekali bayar, tanpa langganan bulanan.</p>
+
+        <div class="btn-col">
+          <a class="btn btn-shopee" data-link="shopee" data-produk="kasirku"><svg><use href="#i-bag"/></svg><span class="btn-label">Beli di Shopee</span></a>
+          <a class="btn btn-lynk" data-link="lynk" data-produk="kasirku"><svg><use href="#i-link"/></svg><span class="btn-label">Beli di Lynk</span></a>
+          <a class="btn btn-wa" data-link="wa" data-produk="kasirku"><svg><use href="#i-wa"/></svg><span class="btn-label">Chat WhatsApp</span></a>
+        </div>
+
+        <ul class="poin">
+          <li>Offline</li>
+          <li>Sekali bayar</li>
+          <li>Data di HP sendiri</li>
+        </ul>
+      </div>
+
+      <div class="hp" aria-hidden="true">
+        <div class="hp-layar">
+          <div class="hp-bar">Kasirku</div>
+          <div class="hp-isi">
+            <div class="hp-row"><span>Item</span><b>× 2</b></div>
+            <div class="hp-row"><span>Item</span><b>× 1</b></div>
+            <div class="hp-row"><span>Item</span><b>× 3</b></div>
+            <div class="hp-skel" style="width:70%"></div>
+            <div class="hp-skel" style="width:45%"></div>
+          </div>
+          <div class="hp-total">Bayar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN (fakta yang sudah pasti) -->
+  <section>
+    <div class="wrap">
+      <h2>Kenapa Kasirku</h2>
+      <p class="sub">Dibuat untuk usaha kecil yang butuh kasir simpel tanpa ribet.</p>
+      <div class="grid grid-3">
+        <div class="kartu">
+          <div class="ikon"><svg><use href="#i-off"/></svg></div>
+          <h3>Jalan tanpa internet</h3>
+          <p>Sinyal hilang atau kuota habis, transaksi tetap bisa dicatat.</p>
+        </div>
+        <div class="kartu">
+          <div class="ikon"><svg><use href="#i-sekali"/></svg></div>
+          <h3>Sekali bayar</h3>
+          <p>Lisensi putus. Tidak ada tagihan bulanan atau tahunan.</p>
+        </div>
+        <div class="kartu">
+          <div class="ikon"><svg><use href="#i-hp"/></svg></div>
+          <h3>Data di HP sendiri</h3>
+          <p>Data penjualan tersimpan di HP Anda, bukan di server orang lain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FITUR — TODO: ganti 3 kartu di bawah dengan fitur asli Kasirku -->
+  <section id="fitur" class="alt">
+    <div class="wrap">
+      <h2>Fitur</h2>
+      <p class="sub">Yang bisa Anda lakukan dengan Kasirku.</p>
+      <div class="grid grid-3">
+        <div class="kartu todo">
+          <span class="todo-tag">ISI FITUR 1</span>
+          <h3>Nama fitur</h3>
+          <p>Satu kalimat manfaat fitur ini untuk pemilik usaha.</p>
+        </div>
+        <div class="kartu todo">
+          <span class="todo-tag">ISI FITUR 2</span>
+          <h3>Nama fitur</h3>
+          <p>Satu kalimat manfaat fitur ini untuk pemilik usaha.</p>
+        </div>
+        <div class="kartu todo">
+          <span class="todo-tag">ISI FITUR 3</span>
+          <h3>Nama fitur</h3>
+          <p>Satu kalimat manfaat fitur ini untuk pemilik usaha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COCOK UNTUK -->
+  <section>
+    <div class="wrap">
+      <h2>Cocok untuk</h2>
+      <p class="sub">Usaha kecil yang jualan langsung ke pembeli.</p>
+      <div class="chip-row">
+        <div class="chip"><span>🏪</span>Warung</div>
+        <div class="chip"><span>🛒</span>Toko kelontong</div>
+        <div class="chip"><span>☕</span>Cafe &amp; kedai</div>
+        <div class="chip"><span>🧺</span>Usaha rumahan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA BELI -->
+  <section id="cara-beli" class="alt">
+    <div class="wrap">
+      <h2>Cara beli</h2>
+      <p class="sub">Empat langkah, aplikasi langsung bisa dipakai.</p>
+      <ol class="langkah">
+        <li><b>Pilih tempat beli</b><p>Lewat Shopee atau Lynk, mana yang paling nyaman.</p></li>
+        <li><b>Bayar</b><p>Ikuti proses pembayaran di platform yang Anda pilih.</p></li>
+        <li><b>Terima file APK</b><p>Dikirim paling lama 30 menit setelah pembayaran, lewat chat Shopee atau email.</p></li>
+        <li><b>Pasang &amp; pakai</b><p>Install di HP Android dan mulai catat penjualan.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>Pertanyaan umum</h2>
+      <p class="sub">Belum ketemu jawabannya? Tanya langsung lewat WhatsApp.</p>
+      <div class="faq">
+        <details>
+          <summary>Data penjualan saya disimpan di mana?</summary>
+          <p>Di HP Anda sendiri. Kasirku tidak mengirim data ke server.</p>
+        </details>
+        <details>
+          <summary>Bisa dipakai di iPhone?</summary>
+          <p>Belum. Kasirku hanya untuk HP Android.</p>
+        </details>
+        <details>
+          <summary>Perlu internet?</summary>
+          <p>Tidak. Kasirku berjalan offline untuk mencatat transaksi.</p>
+        </details>
+        <details>
+          <summary>Ada biaya bulanan?</summary>
+          <p>Tidak ada. Cukup sekali bayar (lisensi putus).</p>
+        </details>
+        <details>
+          <summary>Berapa lama aplikasinya dikirim?</summary>
+          <p>Paling lama 30 menit setelah pembayaran, lewat chat Shopee atau email.</p>
+        </details>
+        <!-- TODO: isi 3 jawaban di bawah setelah kebijakan final -->
+        <details>
+          <summary>Satu lisensi untuk berapa HP?</summary>
+          <p><span class="todo-tag">ISI JAWABAN</span> Jumlah perangkat per lisensi.</p>
+        </details>
+        <details>
+          <summary>Kalau ada versi baru, apakah dapat update?</summary>
+          <p><span class="todo-tag">ISI JAWABAN</span> Kebijakan update.</p>
+        </details>
+        <details>
+          <summary>Kalau ganti HP bagaimana?</summary>
+          <p><span class="todo-tag">ISI JAWABAN</span> Cara pindah lisensi dan data ke HP baru.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA AKHIR -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>Siap pakai Kasirku?</h2>
+        <p>Pilih tempat beli, atau tanya dulu lewat WhatsApp.</p>
+        <div class="btn-col">
+          <a class="btn btn-shopee" data-link="shopee" data-produk="kasirku"><svg><use href="#i-bag"/></svg><span class="btn-label">Beli di Shopee</span></a>
+          <a class="btn btn-lynk" data-link="lynk" data-produk="kasirku"><svg><use href="#i-link"/></svg><span class="btn-label">Beli di Lynk</span></a>
+          <a class="btn btn-wa" data-link="wa" data-produk="kasirku"><svg><use href="#i-wa"/></svg><span class="btn-label">Chat WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    © <span id="tahun">2026</span> Kasirku<span data-email-wrap> · <a data-email></a></span>
+  </div>
+</footer>
+
+<a class="wa-float" data-link="wa" data-produk="kasirku" aria-label="Chat WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
