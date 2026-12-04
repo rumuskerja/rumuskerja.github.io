@@ -10,7 +10,7 @@ window.TOKO = {
 
   // Nomor WhatsApp Business, format internasional TANPA + dan TANPA spasi.
   // Contoh: 6281234567890
-  whatsapp: "",
+  whatsapp: "6287775569965",
 
   // Email untuk pengiriman file / bantuan (opsional, tampil di footer)
   email: "",
@@ -34,7 +34,7 @@ window.PRODUK = {
     status: "tersedia",
     halaman: "kasirku/",
     shopee: "",   // link listing Shopee, contoh: https://shopee.co.id/...
-    lynk: "",     // link Lynk.id, contoh: https://lynk.id/namatoko/kasirku
+    lynk: "https://lynk.id/rumuskerja/p80j38drnjw4",
     pesanWA: "Halo, saya mau beli Kasirku",
   },
 
