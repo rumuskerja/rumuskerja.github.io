@@ -20,9 +20,9 @@ window.TOKO = {
 
   // Identitas usaha, tampil di footer semua halaman (wajib untuk iklan TikTok/Meta).
   // Kosongkan kalau belum ada; barisnya otomatis disembunyikan.
-  pemilik: "", // TODO: nama pemilik / nama usaha sesuai NIB
-  alamat: "",  // TODO: kota atau alamat usaha, misal "Bekasi, Jawa Barat"
-  nib: "",     // TODO: nomor NIB kalau sudah terbit
+  pemilik: "", // opsional: nama pemilik / nama usaha
+  alamat: "Jakarta Utara, DKI Jakarta",
+  nib: "",     // isi nomor NIB kalau sudah terbit
 
   // Pelacakan iklan. Isi ID dari Events Manager; kosong = pixel tidak dipasang.
   metaPixel: "",   // TODO: Meta Pixel ID (angka), dari business.facebook.com > Events Manager
@@ -48,7 +48,7 @@ window.PRODUK = {
     ringkas: "Aplikasi kasir offline untuk warung, toko, dan cafe. Sekali bayar.",
     ikon: "🧾",
     status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
+    harga: "Rp55.000",
     halaman: "kasirku/",
     gambar: "kasirku/img/01-cover.jpg",
     shopee: "https://id.shp.ee/3qYVaEs8",
@@ -74,7 +74,7 @@ window.PRODUK = {
     ringkas: "Kasir laundry offline: nota kiloan & satuan, DP, status cucian, kabari pelanggan via WA. Sekali bayar.",
     ikon: "🧺",
     status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
+    harga: "Rp42.000",
     halaman: "kasirku-laundry/",
     gambar: "kasirku-laundry/img/01-cover.jpg",
     shopee: "https://id.shp.ee/TXABzEsC",
@@ -98,7 +98,7 @@ window.PRODUK = {
     ringkas: "Kasir resto & kafe offline: tagihan per meja, antrean dapur, add-on & catatan item. Sekali bayar.",
     ikon: "🍽️",
     status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
+    harga: "Rp49.700",
     halaman: "kasirku-resto/",
     gambar: "kasirku-resto/img/01-cover.jpg",
     shopee: "https://id.shp.ee/UiHrDTiM",
