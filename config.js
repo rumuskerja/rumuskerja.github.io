@@ -22,14 +22,16 @@ window.TOKO = {
 /* =====================================================================
    DAFTAR PRODUK — urutan di sini = urutan di beranda.
    status: "tersedia" (kartu bisa diklik) atau "segera" (abu-abu).
+   tampil: false = produk disembunyikan dari beranda (untuk yang belum siap jual).
    halaman: folder halaman produk, misal "kasirku/".
+     Tanpa halaman: kartu langsung membuka link Shopee (atau Lynk) produk itu.
    gambar: foto cover untuk kartu di beranda (opsional).
    faq: daftar tanya-jawab di halaman produk. Ubah teksnya di sini.
    Untuk produk baru: salin satu blok, lalu buat folder halamannya.
    ===================================================================== */
 window.PRODUK = {
   kasirku: {
-    nama: "Kasirku",
+    nama: "KasirKu",
     kategori: "Aplikasi Android",
     ringkas: "Aplikasi kasir offline untuk warung, toko, dan cafe. Sekali bayar.",
     ikon: "🧾",
@@ -50,6 +52,52 @@ window.PRODUK = {
       ["Kalau ganti HP bagaimana?", "Buat file backup di HP lama (Pengaturan > Backup & sinkron), kirim ke tempat aman, lalu pilih Pulihkan dari file backup di HP baru. Data pindah utuh."],
       ["Satu pembelian untuk berapa HP?", "Tidak ada batasan jumlah HP. Tapi satu akun tidak bisa login di dua HP secara bersamaan. Data antar HP bisa digabung lewat file backup."],
       ["Kalau ada versi baru bagaimana?", "Kamu akan menerima link APK baru. Cukup install di atas aplikasi lama tanpa uninstall, data tetap aman. Buat backup dulu sebelum update."],
+    ],
+  },
+
+  kasirkulaundry: {
+    nama: "KasirKu Laundry",
+    kategori: "Aplikasi Android · Laundry",
+    ringkas: "Kasir laundry offline: nota kiloan & satuan, DP, status cucian, kabari pelanggan via WA. Sekali bayar.",
+    ikon: "🧺",
+    status: "tersedia",
+    halaman: "kasirku-laundry/",
+    gambar: "kasirku-laundry/img/01-cover.jpg",
+    shopee: "", // TODO: link listing Shopee KasirKu Laundry (SKU POS-LDR-01)
+    lynk: "",   // TODO: link produk Lynk KasirKu Laundry
+    pesanWA: "Halo, saya mau beli KasirKu Laundry",
+    faq: [
+      ["Perlu internet?", "Tidak. Semua data tersimpan di HP. Internet hanya dipakai saat mengirim nota atau kabar ke pelanggan lewat WhatsApp."],
+      ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka."],
+      ["Bisa dipakai di iPhone?", "Belum. KasirKu Laundry hanya untuk HP Android 6.0 ke atas."],
+      ["Bisa terima DP?", "Bisa. Pilih Bayar DP saat simpan order. Sisanya tercatat dan ditagih saat cucian diambil."],
+      ["Bisa kabari pelanggan lewat WhatsApp?", "Bisa. Ada tombol \"Kabari: cucian siap\" yang membuka WhatsApp dengan pesan siap kirim."],
+      ["Bisa bayar QRIS?", "Bisa. Pasang gambar QRIS toko sekali di Pengaturan. Saat pilih QRIS, kodenya tampil di layar kasir dan pelanggan tinggal scan. Kasir cek dana masuk, lalu konfirmasi pembayaran."],
+      ["Bisa cetak nota?", "Bisa kirim lewat WhatsApp atau PDF, dan mendukung printer thermal Bluetooth 58/80mm. Sebaiknya coba printernya dulu setelah pasang."],
+      ["Bisa dipakai di dua HP?", "Dipakai di 1 HP dalam satu waktu. Kalau ganti HP, pindahkan data lewat file backup."],
+    ],
+  },
+
+  kasirkuresto: {
+    nama: "KasirKu Resto",
+    kategori: "Aplikasi Android · Resto & Kafe",
+    ringkas: "Kasir resto & kafe offline: tagihan per meja, antrean dapur, add-on & catatan item. Sekali bayar.",
+    ikon: "🍽️",
+    status: "tersedia",
+    halaman: "kasirku-resto/",
+    gambar: "kasirku-resto/img/01-cover.jpg",
+    shopee: "", // TODO: link listing Shopee KasirKu Resto (SKU POS-CAF-01)
+    lynk: "",   // TODO: link produk Lynk KasirKu Resto
+    pesanWA: "Halo, saya mau beli KasirKu Resto",
+    faq: [
+      ["Perlu internet?", "Tidak. Semua data tersimpan di HP."],
+      ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka."],
+      ["Bisa dipakai di iPhone?", "Belum. KasirKu Resto hanya untuk HP Android 6.0 ke atas."],
+      ["Dapur bisa pakai HP atau tablet lain?", "Belum. Aplikasi dipakai di 1 HP dalam satu waktu, jadi antrean dapur dilihat dari HP kasir. Data antar HP tidak tersambung otomatis."],
+      ["Bisa topping atau add-on?", "Bisa. Add-on bisa diberi harga, dan tiap item bisa diberi catatan untuk dapur."],
+      ["Bisa pesanan bawa pulang?", "Bisa. Buat pesanan baru atas nama pembeli."],
+      ["Bisa bayar QRIS?", "Bisa. Pasang gambar QRIS toko sekali di Pengaturan. Saat pilih QRIS, kodenya tampil di layar kasir dan pelanggan tinggal scan. Kasir cek dana masuk, lalu konfirmasi pembayaran."],
+      ["Bisa cetak struk?", "Bisa kirim lewat WhatsApp atau PDF, dan mendukung printer thermal Bluetooth 58/80mm. Sebaiknya coba printernya dulu setelah pasang."],
     ],
   },
 
@@ -77,5 +125,30 @@ window.PRODUK = {
     shopee: "https://id.shp.ee/39Xvibfy",
     lynk: "",
     pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
+  },
+
+  promptpack: {
+    nama: "Prompt Pack AI",
+    kategori: "Produk digital · AI",
+    ringkas: "Kumpulan prompt AI siap pakai. Detail isi paket ada di halaman Shopee.",
+    ikon: "✨",
+    status: "tersedia",
+    halaman: "", // belum ada halaman sendiri: kartu langsung membuka Shopee
+    shopee: "", // TODO: link Shopee Prompt Pack AI
+    lynk: "",
+    pesanWA: "Halo, saya mau tanya Prompt Pack AI",
+  },
+
+  // ---- Belum siap jual: disembunyikan (tampil: false). Ubah ke true kalau sudah tayang. ----
+  kalkulatorhpp: {
+    nama: "Kalkulator HPP & Margin Marketplace",
+    kategori: "Template Excel · Seller",
+    ringkas: "Hitung HPP, potongan marketplace, dan margin per produk sebelum pasang harga.",
+    ikon: "🧮",
+    status: "segera",
+    tampil: false,
+    halaman: "",
+    shopee: "",
+    lynk: "",
   },
 };

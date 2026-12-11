@@ -8,10 +8,16 @@
   if (kat) {
     Object.keys(produk).forEach(function (k) {
       var p = produk[k];
-      var siap = p.status === "tersedia" && p.halaman;
+      if (p.tampil === false) return;
+      // Tanpa halaman sendiri: kartu langsung ke Shopee/Lynk produk itu
+      var luar = !p.halaman && (p.shopee || p.lynk);
+      var siap = p.status === "tersedia" && (p.halaman || luar);
       var el = document.createElement(siap ? "a" : "div");
       el.className = "produk" + (siap ? "" : " segera");
-      if (siap) el.href = p.halaman;
+      if (siap) {
+        el.href = p.halaman || luar;
+        if (!p.halaman) { el.target = "_blank"; el.rel = "noopener"; }
+      }
       el.innerHTML =
         '<div class="produk-cover" aria-hidden="true"></div>' +
         '<div class="produk-body"><span class="produk-kat"></span><h3></h3><p></p>' +
@@ -27,7 +33,9 @@
       el.querySelector(".produk-kat").textContent = p.kategori || "";
       el.querySelector("h3").textContent = p.nama || k;
       el.querySelector("p").textContent = p.ringkas || "";
-      el.querySelector(".produk-cta").textContent = siap ? "Lihat produk →" : "Segera hadir";
+      el.querySelector(".produk-cta").textContent = !siap ? "Segera hadir"
+        : p.halaman ? "Lihat produk →"
+        : (p.shopee ? "Lihat di Shopee →" : "Lihat di Lynk →");
       kat.appendChild(el);
     });
   }
