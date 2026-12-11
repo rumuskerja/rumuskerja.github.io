@@ -29,7 +29,7 @@ window.TOKO = {
   nib: "",     // isi nomor NIB kalau sudah terbit
 
   // Pelacakan iklan. Isi ID dari Events Manager; kosong = pixel tidak dipasang.
-  metaPixel: "",   // TODO: Meta Pixel ID (angka), dari business.facebook.com > Events Manager
+  metaPixel: "3211921299001421", // Meta Pixel "Rumus Kerja Web" (portofolio Rumus Kerja)
   tiktokPixel: "", // opsional: TikTok Pixel ID
 };
 
