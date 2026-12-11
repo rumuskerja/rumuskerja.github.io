@@ -63,11 +63,12 @@ window.PRODUK = {
     faq: [
       ["Perlu internet?", "Tidak. Semua data tersimpan di HP. Internet hanya dipakai untuk download pertama dan saat mengirim struk atau backup lewat WhatsApp."],
       ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka. Tidak ada versi Pro."],
+      ["Bisa beli di mana?", "Di Shopee, Lynk, atau langsung lewat WhatsApp. Klik tombol Chat WhatsApp, sebutkan produknya, nanti kami kirim cara bayarnya. File dan panduan dikirim setelah pembayaran diterima."],
+      ["Bisa dipakai di berapa HP?", "Satu pembelian bisa dipasang di HP Android mana saja, tanpa batas jumlah. Tapi aplikasi aktif dipakai di 1 HP dalam satu waktu dan data tidak tersambung otomatis antar HP. Kalau ganti HP atau mau menggabungkan data, pakai file backup."],
       ["Bisa dipakai di iPhone?", "Belum. Saat ini KasirKu hanya untuk HP Android 6.0 ke atas."],
       ["Printer apa yang cocok?", "Printer thermal Bluetooth 58mm atau 80mm. Printer bersifat opsional, struk juga bisa dikirim lewat WhatsApp atau disimpan sebagai PDF."],
       ["Bagaimana cara install?", "Setelah pesanan diproses, file APK dan panduan bergambar kami kirim. Kami bantu lewat chat sampai aplikasi jalan."],
       ["Kalau ganti HP bagaimana?", "Buat file backup di HP lama (Pengaturan > Backup & sinkron), kirim ke tempat aman, lalu pilih Pulihkan dari file backup di HP baru. Data pindah utuh."],
-      ["Satu pembelian untuk berapa HP?", "Tidak ada batasan jumlah HP. Tapi satu akun tidak bisa login di dua HP secara bersamaan. Data antar HP bisa digabung lewat file backup."],
       ["Kalau ada versi baru bagaimana?", "Kamu akan menerima link APK baru. Cukup install di atas aplikasi lama tanpa uninstall, data tetap aman. Buat backup dulu sebelum update."],
     ],
   },
@@ -87,12 +88,13 @@ window.PRODUK = {
     faq: [
       ["Perlu internet?", "Tidak. Semua data tersimpan di HP. Internet hanya dipakai saat mengirim nota atau kabar ke pelanggan lewat WhatsApp."],
       ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka."],
+      ["Bisa beli di mana?", "Di Shopee, Lynk, atau langsung lewat WhatsApp. Klik tombol Chat WhatsApp, sebutkan produknya, nanti kami kirim cara bayarnya. File dan panduan dikirim setelah pembayaran diterima."],
+      ["Bisa dipakai di berapa HP?", "Satu pembelian bisa dipasang di HP Android mana saja, tanpa batas jumlah. Tapi aplikasi aktif dipakai di 1 HP dalam satu waktu dan data tidak tersambung otomatis antar HP. Kalau ganti HP atau mau menggabungkan data, pakai file backup."],
       ["Bisa dipakai di iPhone?", "Belum. KasirKu Laundry hanya untuk HP Android 6.0 ke atas."],
       ["Bisa terima DP?", "Bisa. Pilih Bayar DP saat simpan order. Sisanya tercatat dan ditagih saat cucian diambil."],
       ["Bisa kabari pelanggan lewat WhatsApp?", "Bisa. Ada tombol \"Kabari: cucian siap\" yang membuka WhatsApp dengan pesan siap kirim."],
       ["Bisa bayar QRIS?", "Bisa. Pasang gambar QRIS toko sekali di Pengaturan. Saat pilih QRIS, kodenya tampil di layar kasir dan pelanggan tinggal scan. Kasir cek dana masuk, lalu konfirmasi pembayaran."],
       ["Bisa cetak nota?", "Bisa kirim lewat WhatsApp atau PDF, dan mendukung printer thermal Bluetooth 58/80mm. Sebaiknya coba printernya dulu setelah pasang."],
-      ["Bisa dipakai di dua HP?", "Dipakai di 1 HP dalam satu waktu. Kalau ganti HP, pindahkan data lewat file backup."],
     ],
   },
 
@@ -111,6 +113,8 @@ window.PRODUK = {
     faq: [
       ["Perlu internet?", "Tidak. Semua data tersimpan di HP."],
       ["Ada biaya bulanan?", "Tidak ada. Cukup sekali bayar dan semua fitur langsung terbuka."],
+      ["Bisa beli di mana?", "Di Shopee, Lynk, atau langsung lewat WhatsApp. Klik tombol Chat WhatsApp, sebutkan produknya, nanti kami kirim cara bayarnya. File dan panduan dikirim setelah pembayaran diterima."],
+      ["Bisa dipakai di berapa HP?", "Satu pembelian bisa dipasang di HP Android mana saja, tanpa batas jumlah. Tapi aplikasi aktif dipakai di 1 HP dalam satu waktu dan data tidak tersambung otomatis antar HP. Kalau ganti HP atau mau menggabungkan data, pakai file backup."],
       ["Bisa dipakai di iPhone?", "Belum. KasirKu Resto hanya untuk HP Android 6.0 ke atas."],
       ["Dapur bisa pakai HP atau tablet lain?", "Belum. Aplikasi dipakai di 1 HP dalam satu waktu, jadi antrean dapur dilihat dari HP kasir. Data antar HP tidak tersambung otomatis."],
       ["Bisa topping atau add-on?", "Bisa. Add-on bisa diberi harga, dan tiap item bisa diberi catatan untuk dapur."],
