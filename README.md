@@ -16,6 +16,10 @@ Teks bertanda kuning (`ISI FITUR`, `ISI JAWABAN`) ada di `index.html`, cari kata
 ## Struktur
 - `index.html`: beranda toko, katalog produk otomatis dari `config.js`.
 - `kasirku/index.html`: halaman produk Kasirku.
+- `kasirku-laundry/`, `kasirku-resto/`: halaman edisi KasirKu Laundry dan Resto.
+- `template-laba-seller/`, `masterclass-ai/`: halaman produk lain.
+- Produk tanpa folder halaman (misal Prompt Pack AI): kartu di beranda langsung membuka link Shopee/Lynk di `config.js`.
+- Produk yang belum siap jual bisa disimpan di `config.js` dengan `tampil: false` (tidak muncul di beranda).
 - `assets/`: CSS dan JS bersama semua halaman.
 
 ## Menambah produk baru
