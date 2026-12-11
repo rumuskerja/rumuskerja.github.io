@@ -63,8 +63,8 @@ window.PRODUK = {
     status: "tersedia",
     halaman: "kasirku-laundry/",
     gambar: "kasirku-laundry/img/01-cover.jpg",
-    shopee: "", // TODO: link listing Shopee KasirKu Laundry (SKU POS-LDR-01)
-    lynk: "",   // TODO: link produk Lynk KasirKu Laundry
+    shopee: "https://id.shp.ee/TXABzEsC",
+    lynk: "https://lynk.id/rumuskerja/pk0x5jgn2lmx",
     pesanWA: "Halo, saya mau beli KasirKu Laundry",
     faq: [
       ["Perlu internet?", "Tidak. Semua data tersimpan di HP. Internet hanya dipakai saat mengirim nota atau kabar ke pelanggan lewat WhatsApp."],
@@ -86,8 +86,8 @@ window.PRODUK = {
     status: "tersedia",
     halaman: "kasirku-resto/",
     gambar: "kasirku-resto/img/01-cover.jpg",
-    shopee: "", // TODO: link listing Shopee KasirKu Resto (SKU POS-CAF-01)
-    lynk: "",   // TODO: link produk Lynk KasirKu Resto
+    shopee: "https://id.shp.ee/UiHrDTiM",
+    lynk: "https://lynk.id/rumuskerja/1wq94vl3g9zl",
     pesanWA: "Halo, saya mau beli KasirKu Resto",
     faq: [
       ["Perlu internet?", "Tidak. Semua data tersimpan di HP."],
@@ -122,7 +122,7 @@ window.PRODUK = {
     status: "tersedia",
     halaman: "masterclass-ai/",
     gambar: "masterclass-ai/img/cover.jpg",
-    shopee: "https://id.shp.ee/39Xvibfy",
+    shopee: "https://id.shp.ee/3PJzofY4",
     lynk: "",
     pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
   },
