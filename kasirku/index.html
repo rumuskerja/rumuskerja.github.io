@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css?v=20261211122500">
+  <link rel="stylesheet" href="../assets/style.css?v=20261211150000">
 </head>
 <body>
 
@@ -53,6 +53,7 @@
         <span class="badge">KasirKu · Aplikasi kasir Android</span>
         <h1>Aplikasi kasir &amp; pembukuan <em>untuk UMKM.</em></h1>
         <p class="lead">Jualan sudah ramai, tapi catatan masih di buku? Cukup pakai HP Android yang sudah ada. Sekali bayar, pakai terus, tanpa biaya bulanan.</p>
+        <p class="harga" data-harga="kasirku" hidden>Harga <b></b> · sekali bayar</p>
         <div class="btn-col">
           <a class="btn btn-shopee" data-link="shopee" data-produk="kasirku"><svg><use href="#i-bag"/></svg><span class="btn-label">Beli di Shopee</span></a>
           <a class="btn btn-lynk" data-link="lynk" data-produk="kasirku"><svg><use href="#i-link"/></svg><span class="btn-label">Beli di Lynk</span></a>
@@ -180,12 +181,22 @@
 <footer>
   <div class="wrap">
     © <span id="tahun">2026</span> Rumus Kerja Bertumbuh<span data-email-wrap> · <a data-email></a></span>
+    <div class="foot-usaha">
+      <span data-usaha="pemilik" hidden>Pengelola: <b></b></span>
+      <span data-usaha="alamat" hidden>Alamat: <b></b></span>
+      <span data-usaha="nib" hidden>NIB: <b></b></span>
+    </div>
+    <div class="foot-links">
+      <a href="../syarat-ketentuan/">Syarat &amp; Ketentuan</a>
+      <a href="../syarat-ketentuan/#refund">Kebijakan Refund</a>
+      <a href="../kebijakan-privasi/">Kebijakan Privasi</a>
+    </div>
   </div>
 </footer>
 
 <a class="wa-float" data-link="wa" data-produk="kasirku" aria-label="Chat WhatsApp"><svg><use href="#i-wa"/></svg></a>
 
-<script src="../config.js?v=20261211122500"></script>
-<script src="../assets/app.js?v=20261211122500"></script>
+<script src="../config.js?v=20261211150000"></script>
+<script src="../assets/app.js?v=20261211150000"></script>
 </body>
 </html>

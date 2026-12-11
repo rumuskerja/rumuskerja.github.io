@@ -3,6 +3,34 @@
   var toko = window.TOKO || {};
   var produk = window.PRODUK || {};
 
+  // ---- Pixel iklan (Meta & TikTok). Hanya dipasang kalau ID-nya diisi di config.js ----
+  if (toko.metaPixel) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', String(toko.metaPixel));
+    fbq('track', 'PageView');
+  }
+  if (toko.tiktokPixel) {
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];
+      ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};
+      for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);
+      ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};
+      var o=d.createElement("script");o.type="text/javascript",o.async=!0,o.src=r+"?sdkid="+e+"&lib="+t;var a=d.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+      ttq.load(String(toko.tiktokPixel));ttq.page();
+    }(window, document, 'ttq');
+  }
+  // Catat event klik: LihatProduk, KlikShopee, KlikLynk, KlikWA (dengan nama produk)
+  function lacak(nama, k) {
+    var p = produk[k] || {};
+    var data = { content_name: p.nama || k || "toko", content_ids: [k || "toko"] };
+    try { if (window.fbq) fbq("trackCustom", nama, data); } catch (e) {}
+    try { if (window.ttq) ttq.track(nama === "LihatProduk" ? "ViewContent" : "ClickButton", data); } catch (e) {}
+  }
+
   // Katalog produk di beranda (elemen #katalog)
   var kat = document.getElementById("katalog");
   if (kat) {
@@ -21,7 +49,8 @@
       el.innerHTML =
         '<div class="produk-cover" aria-hidden="true"></div>' +
         '<div class="produk-body"><span class="produk-kat"></span><h3></h3><p></p>' +
-        '<span class="produk-cta"></span></div>';
+        '<span class="produk-harga"></span><span class="produk-cta"></span></div>';
+      if (siap) el.addEventListener("click", function () { lacak("LihatProduk", k); });
       var cv = el.querySelector(".produk-cover");
       if (p.gambar) {
         var im = document.createElement("img");
@@ -33,6 +62,8 @@
       el.querySelector(".produk-kat").textContent = p.kategori || "";
       el.querySelector("h3").textContent = p.nama || k;
       el.querySelector("p").textContent = p.ringkas || "";
+      var hg = el.querySelector(".produk-harga");
+      if (p.harga) hg.textContent = p.harga; else hg.remove();
       el.querySelector(".produk-cta").textContent = !siap ? "Segera hadir"
         : p.halaman ? "Lihat produk →"
         : (p.shopee ? "Lihat di Shopee →" : "Lihat di Lynk →");
@@ -76,6 +107,8 @@
     }
 
     if (url) {
+      var ev = { shopee: "KlikShopee", lynk: "KlikLynk", wa: "KlikWA" }[jenis];
+      if (ev) el.addEventListener("click", function () { lacak(ev, el.dataset.produk); });
       el.href = url;
       el.target = "_blank";
       el.rel = "noopener";
@@ -91,6 +124,18 @@
     } else {
       el.closest("[data-email-wrap]") && (el.closest("[data-email-wrap]").hidden = true);
     }
+  });
+
+  // Harga di halaman produk (elemen data-harga="kunci")
+  document.querySelectorAll("[data-harga]").forEach(function (el) {
+    var h = (produk[el.dataset.harga] || {}).harga;
+    if (h) { el.querySelector("b").textContent = h; el.hidden = false; }
+  });
+
+  // Identitas usaha di footer (elemen data-usaha="pemilik|alamat|nib")
+  document.querySelectorAll("[data-usaha]").forEach(function (el) {
+    var v = toko[el.dataset.usaha];
+    if (v) { el.querySelector("b").textContent = v; el.hidden = false; }
   });
 
   var th = document.getElementById("tahun");

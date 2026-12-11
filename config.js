@@ -17,6 +17,16 @@ window.TOKO = {
 
   // Pesan otomatis untuk tombol WhatsApp di beranda
   pesanWA: "Halo Rumus Kerja Bertumbuh, saya mau tanya produknya",
+
+  // Identitas usaha, tampil di footer semua halaman (wajib untuk iklan TikTok/Meta).
+  // Kosongkan kalau belum ada; barisnya otomatis disembunyikan.
+  pemilik: "", // TODO: nama pemilik / nama usaha sesuai NIB
+  alamat: "",  // TODO: kota atau alamat usaha, misal "Bekasi, Jawa Barat"
+  nib: "",     // TODO: nomor NIB kalau sudah terbit
+
+  // Pelacakan iklan. Isi ID dari Events Manager; kosong = pixel tidak dipasang.
+  metaPixel: "",   // TODO: Meta Pixel ID (angka), dari business.facebook.com > Events Manager
+  tiktokPixel: "", // opsional: TikTok Pixel ID
 };
 
 /* =====================================================================
@@ -26,6 +36,8 @@ window.TOKO = {
    halaman: folder halaman produk, misal "kasirku/".
      Tanpa halaman: kartu langsung membuka link Shopee (atau Lynk) produk itu.
    gambar: foto cover untuk kartu di beranda (opsional).
+   harga: harga jual yang tampil di kartu & halaman produk, misal "Rp99.000".
+     Kosong = harga tidak tampil. Samakan dengan harga di Shopee/Lynk.
    faq: daftar tanya-jawab di halaman produk. Ubah teksnya di sini.
    Untuk produk baru: salin satu blok, lalu buat folder halamannya.
    ===================================================================== */
@@ -36,6 +48,7 @@ window.PRODUK = {
     ringkas: "Aplikasi kasir offline untuk warung, toko, dan cafe. Sekali bayar.",
     ikon: "🧾",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "kasirku/",
     gambar: "kasirku/img/01-cover.jpg",
     shopee: "https://id.shp.ee/3qYVaEs8",
@@ -61,6 +74,7 @@ window.PRODUK = {
     ringkas: "Kasir laundry offline: nota kiloan & satuan, DP, status cucian, kabari pelanggan via WA. Sekali bayar.",
     ikon: "🧺",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "kasirku-laundry/",
     gambar: "kasirku-laundry/img/01-cover.jpg",
     shopee: "https://id.shp.ee/TXABzEsC",
@@ -84,6 +98,7 @@ window.PRODUK = {
     ringkas: "Kasir resto & kafe offline: tagihan per meja, antrean dapur, add-on & catatan item. Sekali bayar.",
     ikon: "🍽️",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "kasirku-resto/",
     gambar: "kasirku-resto/img/01-cover.jpg",
     shopee: "https://id.shp.ee/UiHrDTiM",
@@ -107,6 +122,7 @@ window.PRODUK = {
     ringkas: "Hitung laba bersih otomatis: admin, gratis ongkir, dan voucher.",
     ikon: "📈",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "template-laba-seller/",
     gambar: "template-laba-seller/img/cover.jpg",
     shopee: "https://id.shp.ee/BiABTSkf",
@@ -120,6 +136,7 @@ window.PRODUK = {
     ringkas: "Video tutorial AI step by step: teks, gambar, video, audio, sampai konten affiliate.",
     ikon: "🤖",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "masterclass-ai/",
     gambar: "masterclass-ai/img/cover.jpg",
     shopee: "https://id.shp.ee/3PJzofY4",
@@ -133,6 +150,7 @@ window.PRODUK = {
     ringkas: "Kumpulan prompt AI siap pakai. Detail isi paket ada di halaman Shopee.",
     ikon: "✨",
     status: "tersedia",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     halaman: "", // belum ada halaman sendiri: kartu langsung membuka Shopee
     shopee: "", // TODO: link Shopee Prompt Pack AI
     lynk: "",
@@ -146,6 +164,7 @@ window.PRODUK = {
     ringkas: "Hitung HPP, potongan marketplace, dan margin per produk sebelum pasang harga.",
     ikon: "🧮",
     status: "segera",
+    harga: "", // TODO: harga jual, misal "Rp99.000"
     tampil: false,
     halaman: "",
     shopee: "",
