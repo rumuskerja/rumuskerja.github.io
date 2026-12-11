@@ -18,6 +18,10 @@ window.TOKO = {
   // Pesan otomatis untuk tombol WhatsApp di beranda
   pesanWA: "Halo Rumus Kerja Bertumbuh, saya mau tanya produknya",
 
+  // Media sosial (tampil di footer semua halaman). Kosong = tidak tampil.
+  instagram: "https://www.instagram.com/rumuskerja/",
+  tiktok: "https://www.tiktok.com/@rumuskerja.bertumbuh",
+
   // Identitas usaha, tampil di footer semua halaman (wajib untuk iklan TikTok/Meta).
   // Kosongkan kalau belum ada; barisnya otomatis disembunyikan.
   pemilik: "", // opsional: nama pemilik / nama usaha

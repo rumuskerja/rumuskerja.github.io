@@ -218,3 +218,9 @@ a.produk:hover { border-color: var(--tosca); transform: translateY(-2px); }
 .legal h2 { font-size: 22px; margin: 28px 0 8px; }
 .legal p, .legal li { color: var(--teks-2); font-size: 17px; max-width: 70ch; }
 .legal .catatan { background: var(--bg-2); border: 1px solid var(--garis); border-radius: 12px; padding: 14px 16px; }
+
+/* ---- Media sosial ---- */
+.foot-sosmed { display: flex; gap: 12px; margin-top: 14px; }
+.foot-sosmed a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--garis); border-radius: 999px; color: var(--teks); text-decoration: none; font-weight: 700; }
+.foot-sosmed a:hover { border-color: var(--tosca); color: var(--tosca-tua); }
+.foot-sosmed svg { width: 18px; height: 18px; }

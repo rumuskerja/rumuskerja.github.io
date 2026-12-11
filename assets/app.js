@@ -138,6 +138,12 @@
     if (v) { el.querySelector("b").textContent = v; el.hidden = false; }
   });
 
+  // Link media sosial di footer (elemen data-sosmed="instagram|tiktok")
+  document.querySelectorAll("[data-sosmed]").forEach(function (el) {
+    var u = toko[el.dataset.sosmed];
+    if (u) { el.href = u; el.target = "_blank"; el.rel = "noopener"; el.hidden = false; }
+  });
+
   var th = document.getElementById("tahun");
   if (th) th.textContent = new Date().getFullYear();
 })();
