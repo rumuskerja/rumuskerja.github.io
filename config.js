@@ -52,7 +52,7 @@ window.PRODUK = {
     ringkas: "Aplikasi kasir offline untuk warung, toko, dan cafe. Sekali bayar.",
     ikon: "🧾",
     status: "tersedia",
-    harga: "Rp55.000",
+    harga: "Rp35.000",
     halaman: "kasirku/",
     gambar: "kasirku/img/01-cover.jpg",
     shopee: "https://id.shp.ee/3qYVaEs8",
