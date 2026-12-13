@@ -55,7 +55,7 @@ window.PRODUK = {
     harga: "Rp35.000",
     halaman: "kasirku/",
     gambar: "kasirku/img/01-cover.jpg",
-    shopee: "https://id.shp.ee/3qYVaEs8",
+    shopee: "https://shopee.co.id/product/1939098113/47973122327?stm_medium=referral&stm_source=rw&uls_trackid=57bshudq00r6",
     lynk: "https://lynk.id/rumuskerja/p80j38drnjw4",
     pesanWA: "Halo, saya mau beli KasirKu",
 
@@ -82,7 +82,7 @@ window.PRODUK = {
     harga: "Rp42.000",
     halaman: "kasirku-laundry/",
     gambar: "kasirku-laundry/img/01-cover.jpg",
-    shopee: "https://id.shp.ee/TXABzEsC",
+    shopee: "https://shopee.co.id/product/1939098113/50973074378?stm_medium=referral&stm_source=rw&uls_trackid=57bsjeoi00gj",
     lynk: "https://lynk.id/rumuskerja/pk0x5jgn2lmx",
     pesanWA: "Halo, saya mau beli KasirKu Laundry",
     faq: [
@@ -107,7 +107,7 @@ window.PRODUK = {
     harga: "Rp49.700",
     halaman: "kasirku-resto/",
     gambar: "kasirku-resto/img/01-cover.jpg",
-    shopee: "https://id.shp.ee/UiHrDTiM",
+    shopee: "https://shopee.co.id/product/1939098113/46323084391?stm_medium=referral&stm_source=rw&uls_trackid=57bsjgpl00r6",
     lynk: "https://lynk.id/rumuskerja/1wq94vl3g9zl",
     pesanWA: "Halo, saya mau beli KasirKu Resto",
     faq: [
@@ -122,60 +122,5 @@ window.PRODUK = {
       ["Bisa bayar QRIS?", "Bisa. Pasang gambar QRIS toko sekali di Pengaturan. Saat pilih QRIS, kodenya tampil di layar kasir dan pelanggan tinggal scan. Kasir cek dana masuk, lalu konfirmasi pembayaran."],
       ["Bisa cetak struk?", "Bisa kirim lewat WhatsApp atau PDF, dan mendukung printer thermal Bluetooth 58/80mm. Sebaiknya coba printernya dulu setelah pasang."],
     ],
-  },
-
-  labaseller: {
-    nama: "Template Excel Hitung Laba Bersih Seller",
-    kategori: "Template Excel · Shopee & TikTok",
-    ringkas: "Hitung laba bersih otomatis: admin, gratis ongkir, dan voucher.",
-    ikon: "📈",
-    status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
-    halaman: "template-laba-seller/",
-    gambar: "template-laba-seller/img/cover.jpg",
-    shopee: "https://id.shp.ee/BiABTSkf",
-    lynk: "",
-    pesanWA: "Halo, saya mau beli Template Excel Hitung Laba Bersih Seller",
-  },
-
-  masterclassai: {
-    nama: "Kursus Masterclass AI",
-    kategori: "Kursus video",
-    ringkas: "Video tutorial AI step by step: teks, gambar, video, audio, sampai konten affiliate.",
-    ikon: "🤖",
-    status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
-    halaman: "masterclass-ai/",
-    gambar: "masterclass-ai/img/cover.jpg",
-    shopee: "https://id.shp.ee/3PJzofY4",
-    lynk: "",
-    pesanWA: "Halo, saya mau tanya Kursus Masterclass AI",
-  },
-
-  promptpack: {
-    nama: "Prompt Pack AI",
-    kategori: "Produk digital · AI",
-    ringkas: "Kumpulan prompt AI siap pakai. Detail isi paket ada di halaman Shopee.",
-    ikon: "✨",
-    status: "tersedia",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
-    halaman: "", // belum ada halaman sendiri: kartu langsung membuka Shopee
-    shopee: "", // TODO: link Shopee Prompt Pack AI
-    lynk: "",
-    pesanWA: "Halo, saya mau tanya Prompt Pack AI",
-  },
-
-  // ---- Belum siap jual: disembunyikan (tampil: false). Ubah ke true kalau sudah tayang. ----
-  kalkulatorhpp: {
-    nama: "Kalkulator HPP & Margin Marketplace",
-    kategori: "Template Excel · Seller",
-    ringkas: "Hitung HPP, potongan marketplace, dan margin per produk sebelum pasang harga.",
-    ikon: "🧮",
-    status: "segera",
-    harga: "", // TODO: harga jual, misal "Rp99.000"
-    tampil: false,
-    halaman: "",
-    shopee: "",
-    lynk: "",
   },
 };
