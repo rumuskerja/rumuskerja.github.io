@@ -19,6 +19,7 @@ Teks bertanda kuning (`ISI FITUR`, `ISI JAWABAN`) ada di `index.html`, cari kata
 - `kasirku-laundry/`, `kasirku-resto/`: halaman edisi KasirKu Laundry dan Resto.
 - Produk tanpa folder halaman : kartu di beranda langsung membuka link Shopee/Lynk di `config.js`.
 - Produk yang belum siap jual bisa disimpan di `config.js` dengan `tampil: false` (tidak muncul di beranda).
+- `link/`: halaman "semua link" untuk bio IG/TikTok (produk, Shopee, Lynk, WA, sosmed), isi otomatis dari `config.js`.
 - `assets/`: CSS dan JS bersama semua halaman.
 
 ## Menambah produk baru
