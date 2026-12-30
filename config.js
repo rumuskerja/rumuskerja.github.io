@@ -26,7 +26,7 @@ window.TOKO = {
   // Kosongkan kalau belum ada; barisnya otomatis disembunyikan.
   pemilik: "", // opsional: nama pemilik / nama usaha
   alamat: "Jakarta Utara, DKI Jakarta",
-  nib: "",     // isi nomor NIB kalau sudah terbit
+  nib: "1712260062544",
 
   // Pelacakan iklan. Isi ID dari Events Manager; kosong = pixel tidak dipasang.
   metaPixel: "3211921299001421", // Meta Pixel "Rumus Kerja Web" (portofolio Rumus Kerja)
